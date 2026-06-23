@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "@oneisland/gcode": "^0.0.2",
-    "cncjs": "^1.10.3"
+    "cncjs": "^1.11.1"
   },
   "name": "ol-synth-kicad",
   "description": "## TODO - [X] Makefile to build stuff like Gerber and gcode - [X] CLI for Kicad to export Gerber and Excellon files for PCB: https://docs.kicad.org/7.0/en/cli/cli.html",
